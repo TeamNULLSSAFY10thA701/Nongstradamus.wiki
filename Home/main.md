@@ -1,1 +1,1 @@
-![홈_화면](uploads/0406be84597f19c1eac7fe32574978b5/홈_화면.png)
+![메인수정1](uploads/549ad2282d86984e6c653613eeb4bf27/메인수정1.png)

@@ -1,0 +1,1 @@
+![architecture](uploads/f24200b0c8f2d964b583533bd828e4a8/architecture.png)

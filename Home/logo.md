@@ -1,0 +1,1 @@
+![full_logo_1](uploads/35e9e5d8428cc67e89dfb4477f21e6e4/full_logo_1.png)

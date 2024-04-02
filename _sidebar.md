@@ -1,3 +1,9 @@
 <details><summary>[농스트라다무스](./Home)</summary>
      &nbsp;&nbsp; 🚩 [프로젝트 목표](./Home/Project_Goals)<br />
+     &nbsp;&nbsp; 🚩 [기획 및 설계](./Home/design)<br />
+     &nbsp;&nbsp; 🚩 [Front End](./Home/front-end)<br />
+     &nbsp;&nbsp; 🚩 [Back End](./Home/back-end)<br />
+     &nbsp;&nbsp; 🚩 [Data Server](./Home/data)<br />
+     &nbsp;&nbsp; 🚩 [기대 효과](./Home/benefit)<br />
+     &nbsp;&nbsp; 🚩 [Team Null](./Team-Null)<br />
 </details>

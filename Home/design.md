@@ -8,14 +8,36 @@
   - concept
     + 농산물 가격을 예측하고 예측 데이터를 기반으로 구입할 농산물을 추천해준다.
     + **농산물**과 예언가 **노스트라다무스**를 합쳐 **농스트라다무스**라는 이름을 지었다.
+    ![logo]()
   - 차별화 전략
     + 기존의 농산물 시세 예측 사이트를 벤치 마킹하여 과거 데이터와 미래 예측 데이터를 그래프로 제공
     + 이전의 사이트는 데이터를 보여주는데 그쳤다면 **농스트라다무스**는 더 나아가 예측 데이터를 분석하여 _어떤 농산물을 사야하는지 추천_함
     + 예측 데이터를 활용하여 레시피를 추천함으로써 농산물 구입이 자연스럽게 요리로 이어지도록함
 2. 설계
   - 아키테처
-    + ![architecture](uploads/f24200b0c8f2d964b583533bd828e4a8/architecture.png)
+    + 사용자는 모바일에서 웹브라우저로 접속
+    + Nginx가 프록시 역할을 하여 사용자 리퀘스트는 front server로 그 밖의 리퀘스트는 back server로 보냄
+    + 사용자에게 front server에서 응답
+    + 프론트 페이지에서 back server로 리퀘스트를 날려 데이터를 받아옴
+    + back server는 database(Mariadb)를 조회하여 데이터를 가져오고 가져온 데이터를 가공하여 응답
+    + back server에서 매일 자정 데이터를 수집 database에 저장
+    + data server(Flask)에서 수집된 데이터를 database에서 조회하여 학습하고 농산물 가격을 예측하여 database에 저장
+    + back server에서 매일 4시에 이전 데이터를 지우고 새로운 데이터를 로드
+    ![architecture](uploads/f24200b0c8f2d964b583533bd828e4a8/architecture.png)
   - 화면
+    + 메인 화면
+    + 항목별 시세 예측 화면
+    + 레시피 추천 화면
   - api
+    + 메인 화면 api
+    ![main]()
+    + 항목별 시세 예측 화면 api
+    ![price]()
+    + 레시피 추천 화면 api
+    ![recipe]()
   - data base
+    + 기본 테이블
+    ![database]()
+    + 가상 테이블
+    ![view]()
   - algorithm

@@ -1,5 +1,5 @@
 <details><summary> [농스트라다무스](./Home)</summary>
-     &nbsp;&nbsp; 🚩 [프로젝트 목표](./Home/Project_Goals)<br />
+     &nbsp;&nbsp; 🚩 [프로젝트 목표](./Home/Project_Goals)
      &nbsp;&nbsp;<details><summary>🎨[기획 및 설계](./Home/design)</summary>
          &nbsp;&nbsp;&nbsp;&nbsp;[api-main](./Home/design/main)<br />
          &nbsp;&nbsp;&nbsp;&nbsp;[api-price](./Home/design/price)<br />

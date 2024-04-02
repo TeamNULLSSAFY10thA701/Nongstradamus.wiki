@@ -8,7 +8,7 @@
   - concept
     + 농산물 가격을 예측하고 예측 데이터를 기반으로 구입할 농산물을 추천해준다.
     + **농산물**과 예언가 **노스트라다무스**를 합쳐 **농스트라다무스**라는 이름을 지었다.
-    ![logo]()
+    <br />![logo](uploads/35e9e5d8428cc67e89dfb4477f21e6e4/full_logo_1.png)<br />
   - 차별화 전략
     + 기존의 농산물 시세 예측 사이트를 벤치 마킹하여 과거 데이터와 미래 예측 데이터를 그래프로 제공
     + 이전의 사이트는 데이터를 보여주는데 그쳤다면 **농스트라다무스**는 더 나아가 예측 데이터를 분석하여 _어떤 농산물을 사야하는지 추천_함
@@ -23,21 +23,21 @@
     + back server에서 매일 자정 데이터를 수집 database에 저장
     + data server(Flask)에서 수집된 데이터를 database에서 조회하여 학습하고 농산물 가격을 예측하여 database에 저장
     + back server에서 매일 4시에 이전 데이터를 지우고 새로운 데이터를 로드
-    ![architecture](uploads/f24200b0c8f2d964b583533bd828e4a8/architecture.png)
+    <br />![architecture](uploads/f24200b0c8f2d964b583533bd828e4a8/architecture.png)<br />
   - 화면
     + 메인 화면
     + 항목별 시세 예측 화면
     + 레시피 추천 화면
   - api
     + 메인 화면 api
-    ![main]()
+    <br />![main]()<br />
     + 항목별 시세 예측 화면 api
-    ![price]()
+    <br />![price]()<br />
     + 레시피 추천 화면 api
-    ![recipe]()
+    <br />![recipe]()<br />
   - data base
     + 기본 테이블
-    ![database]()
+    <br />![database]()<br />
     + 가상 테이블
-    ![view]()
+    <br />![view]()<br />
   - algorithm

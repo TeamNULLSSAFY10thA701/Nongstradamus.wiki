@@ -14,7 +14,7 @@
     + 예측 데이터를 활용하여 레시피를 추천함으로써 농산물 구입이 자연스럽게 요리로 이어지도록함
 2. 설계
   - 아키테처
-    + [[./architecture]]
+    + <img src="./arichecture" />
   - 화면
   - api
   - data base

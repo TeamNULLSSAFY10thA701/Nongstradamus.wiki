@@ -1,5 +1,5 @@
 # 농스트라 다무스 TEAM NULL :homes: 
-1. [프로젝트 목표](./Project_Goals)
+1. [프로젝트 목표](./Home/Project_Goals)
 2. [프로젝트 기획](url)
 3. [프로젝트 설계](url)
 4. [프로젝트 구현 - FrontEnd](url)

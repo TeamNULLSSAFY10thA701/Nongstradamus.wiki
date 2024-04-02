@@ -30,7 +30,7 @@
     + 레시피 추천 화면
   - api
     + 메인 화면 api
-    <br />![main]()<br />
+    <br />![main](uploads/0406be84597f19c1eac7fe32574978b5/홈_화면.png)<br />
     + 항목별 시세 예측 화면 api
     <br />![price]()<br />
     + 레시피 추천 화면 api

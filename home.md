@@ -5,4 +5,4 @@
 5. [프로젝트 구현 - Backend](./Home/back-end)
 5. [프론젝트 구현 - data](./Home/data)
 6. [프로젝트 기대 효과](./Home/benefit)
-7. [팀원 소개 및 회고](./Team-null)
+7. [팀원 소개 및 회고](./Team-Null)

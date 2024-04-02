@@ -26,15 +26,16 @@
     <br />![architecture](uploads/f24200b0c8f2d964b583533bd828e4a8/architecture.png)<br />
   - 화면
     + 메인 화면
-    + 항목별 시세 예측 화면
-    + 레시피 추천 화면
-  - api
-    + 메인 화면 api
     <br />![main](uploads/549ad2282d86984e6c653613eeb4bf27/메인수정1.png)<br />
-    + 항목별 시세 예측 화면 api
+    + 항목별 시세 예측 화면
     <br />![price](uploads/9880550b28b6cf7dc52ef0f24de4c908/품목의_가격_변동_추이_모달_.png)<br />
-    + 레시피 추천 화면 api
-    <br />![recipe](uploads/87539a172e87e910442bdabb0a657b6f/오늘의_레시피.png)<br />
+    + 레시피 추천 화면
+     <br />![recipe](uploads/87539a172e87e910442bdabb0a657b6f/오늘의_레시피.png)<br />
+  - api
+    + [메인 화면 api](./design/main)
+    + [품목별 시세 예측 화면 api](./design/price)
+    + [레시피 추천 화면 api](./design/recipe)
+   
   - data base
     + 기본 테이블
     <br />![database](uploads/114ae5320353e32bd5ccfe6988c672c6/농스트라다무스.png)<br />
@@ -43,3 +44,6 @@
     <br />![view](uploads/c9923d302d5fbb084546f528dcdc590a/image.png)<br />
     <br />![view](uploads/aed182d2f571ed961801b118e97c4e5f/image.png)<br />
   - algorithm
+    + 가격 예측: [LightGBM](./design/lgbm)
+    + [농산물 추천 알고리즘](./design/recommend)
+    + [레시피 추천 알고리즘](./design/recipe)

@@ -46,4 +46,3 @@
 5. algorithm
   + 가격 예측: [LightGBM](./design/lgbm)
   + [농산물 추천 알고리즘](./design/recommend)
-  + [레시피 추천 알고리즘](./design/recipe)

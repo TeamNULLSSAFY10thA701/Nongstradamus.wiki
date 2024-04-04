@@ -1,12 +1,12 @@
 # 기대효과
 
-<img src="uploads/6f7a4e51e6a08659b7622ed83f575086/image.png" width="50%"/>
+<img src="uploads/6f7a4e51e6a08659b7622ed83f575086/image.png" width="20%"/>
 
 - 여러 요소를 고려한 예측 가격을 통하여 합리적인 소비 가능
 
 - 국내/국제유가, 농산물 도매데이터, 기상 데이터 등을 분석하여 다양한 요인이 나타나도 정확한 예측을 가능케함.
 
 
-<img src="uploads/1fce32e07b5584de82d877e6ded8844d/image.png" width="50%" />
+<img src="uploads/1fce32e07b5584de82d877e6ded8844d/image.png" width="20%" />
 
 - 소비 기한이 짧은 농산물의 소비를 효과적으로 만들 수 있음

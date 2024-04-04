@@ -4,8 +4,7 @@
      &nbsp;&nbsp;&nbsp;&nbsp;[api-price](./Home/design/price)<br />
      &nbsp;&nbsp;&nbsp;&nbsp;[api-recipe](./Home/design/reicpe)<br />
      &nbsp;&nbsp;&nbsp;&nbsp;[LightGBM](./Home/design/lgbm)<br />
-     &nbsp;&nbsp;&nbsp;&nbsp;[농산물 추천 알고리즘](./Home/design/recommend)<br />
-     &nbsp;&nbsp;&nbsp;&nbsp;[레시피 추천 알고리즘](./Home/design/)
+     &nbsp;&nbsp;&nbsp;&nbsp;[농산물 추천 알고리즘](./Home/design/recommend)
 </details>
 
  &nbsp;&nbsp; ✨ [Front End](./Home/front-end)<br />

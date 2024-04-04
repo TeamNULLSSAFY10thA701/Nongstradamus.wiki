@@ -9,4 +9,6 @@
 
 <img src="uploads/1fce32e07b5584de82d877e6ded8844d/image.png" width="20%" />
 
+
+
 - 소비 기한이 짧은 농산물의 소비를 레시피 추천을 통하여 효과적으로 만들 수 있음

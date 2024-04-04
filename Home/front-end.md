@@ -4,7 +4,7 @@
 <br>
 
 ### 오늘 꼭 사세요
-![오늘꼭사세요](uploads/80b24bad2d60be54e479f863134b34e7/오늘꼭사세요.gif)
+<img src="uploads/80b24bad2d60be54e479f863134b34e7/오늘꼭사세요.gif" width="50" height="50"/>
 > 당일, 농산물 중 하락세 혹은, 시세 하락폭이 가장 큰 농산물을 추천
 
 <br>

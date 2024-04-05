@@ -9,6 +9,5 @@
 
  &nbsp;&nbsp; ✨ [Front End](./Home/front-end)<br />
  &nbsp;&nbsp; 🚚 [Back End](./Home/back-end)<br />
- &nbsp;&nbsp; :chart_with_upwards_trend: [Data Server](./Home/data)<br />
  &nbsp;&nbsp; :tada: [기대 효과](./Home/benefit)<br />
  &nbsp;&nbsp; :clown: [Team Null](./Team-Null)<br />
